@@ -66,14 +66,14 @@ Shah, W. H., Jaimes-Reátegui, R., Huerta-Cuellar, G., García-López, J. H., & 
 ### BibTeX
 
 ```bibtex
-@article{Shah2025PersistentHomology,
-  author  = {Shah, W. Hussain and Jaimes-Re{\'a}tegui, Rider and Huerta-Cuellar, Guillermo and Garc{\'i}a-L{\'o}pez, J. H. and Pisarchik, A. N.},
-  title   = {Persistent homology approach for uncovering transitions to Chaos},
-  journal = {Chaos, Solitons & Fractals},
-  volume  = {192},
-  pages   = {116054},
-  year    = {2025},
-  doi     = {10.1016/j.chaos.2025.116054}
+@article{shah2025persistent,
+  title={Persistent homology approach for uncovering transitions to chaos},
+  author={Shah, W Hussain and Jaimes-Re{\'a}tegui, R and Huerta-Cuellar, G and Garc{\'\i}a-L{\'o}pez, JH and Pisarchik, AN},
+  journal={Chaos, Solitons \& Fractals},
+  volume={192},
+  pages={116054},
+  year={2025},
+  publisher={Elsevier}
 }
 ```
 
