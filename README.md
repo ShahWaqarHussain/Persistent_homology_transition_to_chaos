@@ -12,15 +12,7 @@ The MATLAB codes are used to:
 
 The Python notebooks are used to analyse the time-series data using persistent homology and related topological descriptors.
 
-## Publication
 
-This repository accompanies the following article:
-
-W. Hussain Shah, R. Jaimes-Reátegui, G. Huerta-Cuellar, J. H. García-López, and A. N. Pisarchik, “Persistent homology approach for uncovering transitions to Chaos,” *Chaos, Solitons & Fractals*, vol. 192, article 116054, 2025.
-
-**DOI:** https://doi.org/10.1016/j.chaos.2025.116054
-
-## Repository Contents
 
 ### 1. MATLAB implementation
 
@@ -51,11 +43,6 @@ The notebooks are being organized and refined. Their execution order, data requi
 
 The required input data files must be available at the locations specified in the relevant MATLAB scripts and Python notebooks. Check file paths and parameter settings before running the codes. The full analysis may require substantial memory and computation time, depending on the number and length of the time series.
 
-## Software
-
-- **MATLAB** – Numerical integration, Rössler-system simulation, bifurcation analysis, Lyapunov-exponent calculation, and regression analysis.
-- **Python 3 and Jupyter Notebook** – Phase-space reconstruction and persistent-homology analysis.
-- **Python packages** – Required packages and versions will be listed in `requirements.txt` as the notebooks are finalized.
 
 ## Citation
 
