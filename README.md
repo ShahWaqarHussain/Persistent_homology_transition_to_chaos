@@ -1,6 +1,6 @@
 # Persistent Homology Approach for Uncovering Transitions to Chaos
 
-![Research workflow](Figures/research_workflow.png)
+![Research workflow](homologyfiltration.png)
 
 This repository contains the MATLAB and Python codes used in the study of transitions to chaos in the Rössler system using dynamical-systems analysis and topological data analysis (TDA).
 
